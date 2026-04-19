@@ -1,0 +1,17 @@
+2026-04-19 16:08:03 | INFO  | Fetched https://example.com
+2026-04-19 16:08:03 | INFO  | Saved https://example.com
+2026-04-19 16:08:03 | INFO  | Fetched https://jsonplaceholder.typicode.com/posts/1
+2026-04-19 16:08:03 | INFO  | Saved https://jsonplaceholder.typicode.com/posts/1
+2026-04-19 16:08:03 | INFO  | Fetched https://careers.entnt.in/
+2026-04-19 16:08:03 | INFO  | Saved https://careers.entnt.in/
+2026-04-19 16:08:04 | INFO  | Fetched https://www.entnt.in/
+2026-04-19 16:08:04 | INFO  | Saved https://www.entnt.in/
+2026-04-19 16:08:04 | ERROR | https://httpbin.org/status/500 failed attempt 1: Server error: 500
+2026-04-19 16:08:04 | INFO  | Fetched https://httpbin.org/html
+2026-04-19 16:08:04 | INFO  | Saved https://httpbin.org/html
+2026-04-19 16:08:05 | ERROR | https://httpbin.org/status/500 failed attempt 2: Server error: 500
+2026-04-19 16:08:06 | INFO  | Fetched https://httpbin.org/delay/2
+2026-04-19 16:08:06 | INFO  | Saved https://httpbin.org/delay/2
+2026-04-19 16:08:08 | ERROR | https://httpbin.org/status/500 failed attempt 3: Server error: 500
+2026-04-19 16:08:08 | ERROR | skipping https://httpbin.org/status/500
+2026-04-19 16:08:08 | INFO  | Crawling completed
